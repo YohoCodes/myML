@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "myML"
+version = "0.1.0"
+description = "Personal machine learning helpers for time-series workflows: chronological splitting, staggered time-series CV, Bayesian hyperparameter search with caching, and binary classifier evaluation."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+    { name = "Isaac Yoho", email = "isaacyoho.analysis@gmail.com" },
+]
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "pandas",
+    "scikit-learn",
+    "matplotlib",
+    "seaborn",
+    "scikit-optimize",
+    "tqdm",
+    "joblib",
+]
+
+[tool.setuptools.packages.find]
+include = ["myML*"]

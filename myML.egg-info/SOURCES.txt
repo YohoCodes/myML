@@ -1,0 +1,12 @@
+LICENSE
+README.md
+pyproject.toml
+myML/CV.py
+myML/TrainTest.py
+myML/__init__.py
+myML/model_eval.py
+myML.egg-info/PKG-INFO
+myML.egg-info/SOURCES.txt
+myML.egg-info/dependency_links.txt
+myML.egg-info/requires.txt
+myML.egg-info/top_level.txt
