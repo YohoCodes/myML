@@ -46,7 +46,13 @@ Distributing validation windows across the whole series (rather than stacking th
 
 ## Installation
 
-The package is a plain Python package directory; place `myML/` on your `PYTHONPATH` (or keep it next to your notebook) and import it directly.
+Install directly from GitHub (dependencies are pulled in automatically):
+
+```bash
+pip install "git+https://github.com/YohoCodes/myML.git"
+```
+
+To pin a specific release, append a tag: `pip install "git+https://github.com/YohoCodes/myML.git@v0.1.0"`.
 
 Dependencies:
 
@@ -58,10 +64,6 @@ Dependencies:
 | `scikit-optimize` (`skopt`) | `bayes_search_cv` |
 | `tqdm` | search progress bar |
 | `joblib` | caching `cv_results_` to disk |
-
-```bash
-pip install numpy pandas scikit-learn matplotlib seaborn scikit-optimize tqdm joblib
-```
 
 ---
 
